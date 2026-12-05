@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_inicio"
+        android:title="Inicio"
+        android:icon="@drawable/home"/>
+
+    <item
+        android:id="@+id/nav_favoritos"
+        android:title="Favoritos"
+        android:icon="@drawable/favoritos"/>
+
+    <item
+        android:id="@+id/nav_salir"
+        android:title="Salir"
+        android:icon="@drawable/cerrar_sesion"/>
+
+
+
+
+
+</menu>
